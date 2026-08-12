@@ -1,0 +1,6 @@
+{
+  "name": "Aplikasi Metadata Microstock Cerdas",
+  "description": "Aplikasi AI cerdas untuk pembuat konten microstock. Hasilkan judul, deskripsi, kata kunci SEO, dan kategori secara otomatis untuk Shutterstock, Adobe Stock, dan Freepik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
